@@ -1,0 +1,8 @@
+{
+  "name": "Algebra Tiles Lab",
+  "description": "Interactive visual algebra manipulative for exploring expressions, solving linear equations, factoring quadratics with area models, and literal equation change of subject with reverse BODMAS unpacking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
